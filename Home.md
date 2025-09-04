@@ -1,4 +1,4 @@
-
+```mermaid
 flowchart TD
   %% Original Zo Patient Authentication Flow (speech vs actions, corrected)
 
@@ -52,3 +52,4 @@ flowchart TD
   P -- "No" --> H
   %% Final behavior: silent selection only (no transfer)
   P -- "Yes" --> Q["Action: Silent select record with most recent appointment"]
+```
